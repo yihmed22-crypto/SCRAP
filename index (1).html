@@ -9,7 +9,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cairo:wght@400;600;800;900&display=swap">
 <style>
-  /* Layout: one centered column. Night scrapyard illustration on top, welcome and join button below. */
   :root {
     --bg: #0a1020;
     --bg-2: #101a31;
@@ -38,98 +37,43 @@
   }
   html[lang="en"] body { font-family: "Cairo", "Segoe UI", sans-serif; }
   .wrap { max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
-
   .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-  .tag {
-    font-family: var(--font-en);
-    letter-spacing: .12em;
-    font-size: 22px;
-    color: var(--blue-soft);
-    direction: ltr;
-  }
+  .tag { font-family: var(--font-en); letter-spacing: .12em; font-size: 22px; color: var(--blue-soft); direction: ltr; }
   .lang {
     font: inherit; font-weight: 600; font-size: 14px;
-    color: var(--text);
-    background: var(--bg-2);
+    color: var(--text); background: var(--bg-2);
     border: 1px solid var(--line);
-    padding: 8px 16px;
-    border-radius: 6px;
-    cursor: pointer;
+    padding: 8px 16px; border-radius: 6px; cursor: pointer;
   }
   .lang:hover { border-color: var(--blue); }
   .lang:focus-visible, .join:focus-visible, .copy:focus-visible { outline: 3px solid var(--blue-soft); outline-offset: 3px; }
-
-  .art {
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    overflow: hidden;
-    background: var(--bg-2);
-  }
+  .art { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--bg-2); }
   .art svg { display: block; width: 100%; height: auto; }
-
   .hero { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; }
-  .hero h1 {
-    margin: 0;
-    font-weight: 900;
-    font-size: clamp(2.2rem, 8vw, 4rem);
-    line-height: 1.15;
-    text-wrap: balance;
-  }
+  .hero h1 { margin: 0; font-weight: 900; font-size: clamp(2.2rem, 8vw, 4rem); line-height: 1.15; text-wrap: balance; }
   .hero h1 em { font-style: normal; color: var(--blue); }
   .hero p { margin: 0; max-width: 46ch; color: var(--muted); font-size: 1.05rem; text-wrap: balance; }
-
   .join {
     display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-    margin-top: 6px;
-    padding: 16px 40px;
+    margin-top: 6px; padding: 16px 40px;
     font-weight: 800; font-size: 1.25rem;
     color: #fff; text-decoration: none;
-    background: var(--blue);
-    border-radius: 8px;
+    background: var(--blue); border-radius: 8px;
     border-bottom: 5px solid #1b57b8;
     transition: transform .12s ease, background .12s ease;
   }
   .join:hover { background: #4a92ff; transform: translateY(-2px); }
   .join:active { transform: translateY(2px); border-bottom-width: 2px; }
-
-  .linkrow {
-    display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px;
-    color: var(--muted); font-size: .95rem;
-  }
-  .linkrow code {
-    direction: ltr; unicode-bidi: isolate;
-    background: var(--brown-deep); color: #e8c9a6;
-    padding: 4px 12px; border-radius: 6px; font-size: .95rem;
-  }
-  .copy {
-    font: inherit; font-size: .9rem; font-weight: 600;
-    color: var(--text); background: transparent;
-    border: 1px solid var(--brown);
-    padding: 4px 14px; border-radius: 6px; cursor: pointer;
-  }
+  .linkrow { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; color: var(--muted); font-size: .95rem; }
+  .linkrow code { direction: ltr; unicode-bidi: isolate; background: var(--brown-deep); color: #e8c9a6; padding: 4px 12px; border-radius: 6px; font-size: .95rem; }
+  .copy { font: inherit; font-size: .9rem; font-weight: 600; color: var(--text); background: transparent; border: 1px solid var(--brown); padding: 4px 14px; border-radius: 6px; cursor: pointer; }
   .copy:hover { background: var(--brown-deep); }
-
-  .facts {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px;
-    margin: 0; padding: 0; list-style: none;
-  }
-  .facts li {
-    min-width: 0;
-    padding: 16px 18px;
-    background: var(--brown-deep);
-    border: 1px solid var(--brown);
-    border-radius: 8px;
-    font-weight: 600;
-    text-align: center;
-  }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+  .facts li { min-width: 0; padding: 16px 18px; background: var(--brown-deep); border: 1px solid var(--brown); border-radius: 8px; font-weight: 600; text-align: center; }
   .facts li span { display: block; color: #e8c9a6; font-weight: 400; font-size: .9rem; }
-
   footer { text-align: center; color: var(--muted); font-size: .85rem; }
-
   @media (prefers-reduced-motion: reduce) { .join { transition: none; } }
 </style>
-
-
 </head>
 <body>
 <div class="wrap">
@@ -169,16 +113,13 @@
       <rect width="800" height="480" fill="url(#sky)"/>
       <circle cx="640" cy="90" r="120" fill="url(#glow)"/>
       <circle cx="640" cy="90" r="34" fill="#dfeaff"/>
-      <circle cx="652" cy="82" r="34" fill="#12285a" opacity=".0"/>
       <g fill="#dfeaff" opacity=".8">
         <circle cx="90" cy="60" r="1.6"/><circle cx="180" cy="110" r="1.2"/><circle cx="260" cy="45" r="1.8"/>
         <circle cx="350" cy="90" r="1.2"/><circle cx="450" cy="40" r="1.6"/><circle cx="520" cy="120" r="1.2"/>
         <circle cx="40" cy="150" r="1.2"/><circle cx="740" cy="170" r="1.6"/>
       </g>
 
-      <!-- far scrap hills -->
       <path d="M0 330 L70 290 L130 318 L210 270 L300 312 L380 284 L470 322 L560 280 L650 316 L720 288 L800 320 L800 480 L0 480 Z" fill="#1b2a52"/>
-      <!-- crane -->
       <g stroke="#0c1530" stroke-width="6" fill="none" stroke-linecap="round">
         <path d="M110 330 L110 150 L330 150"/>
         <path d="M110 150 L60 190"/>
@@ -187,7 +128,6 @@
       <rect x="276" y="212" width="28" height="14" fill="#0c1530"/>
       <path d="M110 330 L90 330 L90 350 L140 350 L140 330 Z" fill="#0c1530"/>
 
-      <!-- stacked wrecks left -->
       <g>
         <rect x="20" y="322" width="150" height="40" rx="6" fill="#4b2f1b"/>
         <rect x="40" y="304" width="86" height="22" rx="5" fill="#5b3a22"/>
@@ -195,7 +135,6 @@
         <rect x="30" y="344" width="92" height="22" rx="5" fill="#3a5ca3"/>
         <circle cx="48" cy="406" r="14" fill="#0a0e1a"/><circle cx="142" cy="406" r="14" fill="#0a0e1a"/>
       </g>
-      <!-- stacked wrecks right -->
       <g>
         <rect x="640" y="316" width="150" height="42" rx="6" fill="#2d4a8c"/>
         <rect x="662" y="298" width="86" height="22" rx="5" fill="#3a5ca3"/>
@@ -203,7 +142,6 @@
         <rect x="652" y="340" width="92" height="22" rx="5" fill="#5b3a22"/>
         <circle cx="660" cy="404" r="14" fill="#0a0e1a"/><circle cx="764" cy="404" r="14" fill="#0a0e1a"/>
       </g>
-      <!-- barrels and gears -->
       <g>
         <rect x="190" y="372" width="34" height="46" rx="4" fill="#7a4b2a"/>
         <rect x="190" y="384" width="34" height="5" fill="#3b2514"/><rect x="190" y="401" width="34" height="5" fill="#3b2514"/>
@@ -216,11 +154,9 @@
         </g>
       </g>
 
-      <!-- ground -->
       <rect y="418" width="800" height="62" fill="url(#ground)"/>
       <rect y="418" width="800" height="4" fill="#8a5a34"/>
 
-      <!-- the gang -->
       <g transform="translate(150 436) scale(.78)" style="color:#2d4a8c"><use href="#fig"/></g>
       <g transform="translate(655 436) scale(.78)" style="color:#6a4126"><use href="#fig"/></g>
       <g transform="translate(275 440) scale(.95)" style="color:#6a4126"><use href="#fig"/></g>
@@ -323,4 +259,4 @@
 </script>
 
 </body>
-</html>
+            </html>
